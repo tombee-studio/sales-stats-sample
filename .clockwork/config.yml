@@ -1,0 +1,4 @@
+verification:
+  commands:
+    - name: test
+      run: npm test

@@ -1,0 +1,14 @@
+{
+  "name": "sales-stats-sample",
+  "version": "1.0.0",
+  "description": "サンプル商事の売上明細 (Excel) と来店者数 (CSV) の集計スクリプト",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "report": "node src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
