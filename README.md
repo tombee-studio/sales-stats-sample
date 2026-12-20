@@ -36,15 +36,15 @@ npm test
 
 ## 営業会議と経営方針（架空）
 
-[経営方針の履歴](docs/policy.md) ・ [Word版](docs/policy.docx)
+[経営方針の履歴](docs/policy.docx)
 
-- [1月　初売り後の案内](docs/2026-01.md) ・ [Word版](docs/2026-01.docx)
-- [2月　再来店の重複](docs/2026-02.md) ・ [Word版](docs/2026-02.docx)
-- [3月　年度末の集計](docs/2026-03.md) ・ [Word版](docs/2026-03.docx)
-- [4月　新指標の集計](docs/2026-04.md) ・ [Word版](docs/2026-04.docx)
-- [5月　関連商品の提案](docs/2026-05.md) ・ [Word版](docs/2026-05.docx)
-- [6月　イベント日の分類](docs/2026-06.md) ・ [Word版](docs/2026-06.docx)
-- [7月　雨天時の売場](docs/2026-07.md) ・ [Word版](docs/2026-07.docx)
-- [8月　お盆の応援体制](docs/2026-08.md) ・ [Word版](docs/2026-08.docx)
-- [9月　上期速報の欠測](docs/2026-09.md) ・ [Word版](docs/2026-09.docx)
-- [10月　年末企画の判断](docs/2026-10.md) ・ [Word版](docs/2026-10.docx)
+- [1月　初売り後の案内](docs/2026-01.docx)
+- [2月　再来店の重複](docs/2026-02.docx)
+- [3月　年度末の集計](docs/2026-03.docx)
+- [4月　新指標の集計](docs/2026-04.docx)
+- [5月　関連商品の提案](docs/2026-05.docx)
+- [6月　イベント日の分類](docs/2026-06.docx)
+- [7月　雨天時の売場](docs/2026-07.docx)
+- [8月　お盆の応援体制](docs/2026-08.docx)
+- [9月　上期速報の欠測](docs/2026-09.docx)
+- [10月　年末企画の判断](docs/2026-10.docx)
